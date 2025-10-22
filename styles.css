@@ -1,0 +1,64 @@
+/* Centers text and gives the page a dark background */
+body {
+  text-align: center;
+  background-color: #283149;
+}
+
+/* Styles the main heading */
+h1 {
+  font-size: 5rem; /* Very large title */
+  color: #DBEDF3; /* Light blue text color */
+  font-family: "Arvo", cursive; /* Custom font */
+  text-shadow: 3px 0 #DA0463; /* Creates a shadow effect behind text */
+}
+
+/* Styles the footer */
+footer {
+  color: #DBEDF3;
+  font-family: sans-serif;
+}
+
+/* Each class below adds a unique drum image to the corresponding button */
+.w { background-image: url("images/tom1.png"); }
+.a { background-image: url("images/tom2.png"); }
+.s { background-image: url("images/tom3.png"); }
+.d { background-image: url("images/tom4.png"); }
+.j { background-image: url("images/snare.png"); }
+.k { background-image: url("images/crash.png"); }
+.l { background-image: url("images/kick.png"); }
+
+/* Adds space around the button set */
+.set {
+  margin: 10% auto;
+}
+
+/* The 'pressed' class is temporarily added when a button is clicked or key is pressed */
+.pressed {
+  box-shadow: 0 3px 4px 0 #DBEDF3; /* Adds a glow-like shadow */
+  opacity: 0.5; /* Makes button slightly transparent to show animation */
+}
+
+/* Just a utility class to color text red if needed */
+.red {
+  color: red;
+}
+
+/* Main drum button styling */
+.drum {
+  outline: none; /* Removes blue focus border */
+  border: 10px solid #404B69; /* Thick border for drum-like appearance */
+  font-size: 5rem; /* Big letter (w, a, s, etc.) */
+  font-family: 'Arvo', cursive;
+  line-height: 2; /* Centers text vertically */
+  font-weight: 900; /* Makes the letter bold */
+  color: #DA0463; /* Pink text color */
+  text-shadow: 3px 0 #DBEDF3; /* Light blue shadow for contrast */
+  border-radius: 15px; /* Rounded corners */
+  display: inline-block; /* Allows horizontal alignment */
+  width: 150px;
+  height: 150px;
+  text-align: center;
+  margin: 10px; /* Space between buttons */
+  background-color: white; /* Default button background */
+}
+
